@@ -1,8 +1,8 @@
 # Welcome to the System_Watchdog Wiki!
 
-[[Installation on the Raspberry Pi]] - installing a daemon on Linux is no problem, but this text describes it anyways.
-
 On this page you can find detailed instructions that you can follow to install the System_Watchdog daemon.
+
+[[Installation on the Raspberry Pi]] - installing a daemon on Linux is no problem, but this text describes it anyways.
 
 Currently I‘m creating the Wiki. Pages above this line are already filled with information, the ones below are work in progress.
 
