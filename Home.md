@@ -18,5 +18,3 @@ The Configuration File:
 Configuration types, but these might be optimized regarding system overhead.
   - Docker
   - Process
-
-[[Priming the System]]
