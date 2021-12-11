@@ -2,7 +2,7 @@
 
 ## User
 
-When installing the System_Watchdog Daemon as a service we let it run as the user pi. Since the Daemon has to shut down the RPi when the battery is low, it needs to call the system command shutdown, which can only be executed by the super user root. Raspbian (and Unix in general) has an elegant solution, the command `sudo`, which we use for this.
+When installing the System_Watchdog Daemon as a service we let it run as the user pi. Since the daemon might have to execute all manners of commands as the user root, we need to be able to use the command `sudo`, an elegant solution of Raspbian (and Unix in general) to support the needed privilege elevation
 
 The necessary prerequisite is that the user pi can execute `sudo`without entering a password. This is the case in a normal Raspbian installation, but may not be the case in yours. To test it, enter the following command:
 
