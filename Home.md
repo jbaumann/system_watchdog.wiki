@@ -14,7 +14,8 @@ The Configuration File:
   - [[Command Type]] - The Command type executes an external command to determine whether the service is healthy
   - [[Network Type]] - The Network type checks whether at least on of the given networks is up
   - [[Connectivity]] - The Connectivity type checks whether a route exists to the given IP address
-- Future
+- Future - Please note, that the functionality to use the following services is already available with the existing
+Configuration types, but these might be optimized regarding system overhead.
   - Docker
   - Process
 
