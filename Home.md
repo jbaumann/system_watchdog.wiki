@@ -21,7 +21,7 @@ The following sections exist:
 - The Configuration Types
   - [[Command Type]] - The Command type executes an external command to determine whether the service is healthy
   - [[Network Type]] - The Network type checks whether at least on of the given networks is up
-  - [[Connectivity]] - The Connectivity type checks whether a route exists to the given IP address
+  - [[Connectivity Type]] - The Connectivity type checks whether a route exists to the given IP address
 
 Currently I‘m creating the Wiki. Pages above this line are already filled with information, the ones below are work in progress.
 
