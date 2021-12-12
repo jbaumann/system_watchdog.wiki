@@ -60,6 +60,14 @@ The next step is the repair action. We simply restart our networking with a `sys
 repair = sudo systemctl restart networking
 ```
 
+# Example
+```
+[my new command]
+type = command
+command = /bin/ping -c 1 -t 10 8.8.8.8
+repair = sudo systemctl restart networking
+```
+
 # Options overwriting defaults
 The following options overwrite default values from the [general] section, if need be:
 
