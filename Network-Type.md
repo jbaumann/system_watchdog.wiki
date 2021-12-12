@@ -1,5 +1,5 @@
 # Mandatory Options
-The command type is used by setting the `type` accordingly:
+The network type is used by setting the `type` accordingly:
 ```
 [my new network check]
 type = network
