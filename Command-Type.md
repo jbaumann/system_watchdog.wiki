@@ -11,8 +11,8 @@ The command type needs the following options to be set:
 
 | Option | Explanation |
 |---|---|
-| command | This command is executed to check whether the watched service is working as intended. |
-| repair | This command is executed when the check was unsuccessful for longer than the set timeout. |
+| command | This command is executed to check whether the watched service is working as intended |
+| repair | This command is executed when the check was unsuccessful for longer than the set timeout |
 
 All commands have to use the full path to the executable to ensure that it can be found. Otherwise some errors might occur that are very hard to find. The command has to return the value 0 to signal a successful execution, and the value 1 to signal that something went wrong. Most Linux commands do this already. Command-line parameters can be used without limitation.
 
