@@ -1,5 +1,5 @@
 # Options
-The command type is used by setting the option `type` accordingly:
+The command type is used by setting the `type` accordingly:
 ```
 [my new command]
 type = command
