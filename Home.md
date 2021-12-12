@@ -4,9 +4,9 @@ On this page you can find detailed instructions that you can follow to install t
 
 [[Installation on the Raspberry Pi]] - installing a daemon on Linux is no problem, but this text describes it anyways.
 
-Currently I‘m creating the Wiki. Pages above this line are already filled with information, the ones below are work in progress.
-
 [[Priming the System]] - When you are ready to turn on the functionality of the System_Watchdog read this short text
+
+Currently I‘m creating the Wiki. Pages above this line are already filled with information, the ones below are work in progress.
 
 The Configuration File:
 - [[The General Section]] - The General Section contains default values as well as global values used by the System_Watchdog
