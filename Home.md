@@ -14,6 +14,8 @@ The configuration file contains everything needed to operate the System_Watchdog
 
 A configuration starts with its name in brackets e.g. [my cool config] followed by lines with options and their values, separated by an equal-sign. The available options are in part determined by the type of the configuration, which determines how the System_Watchdog will implement its functionality.
 
+As the type of the configuration is set by the `type` option, the available configuration options change. The most important one, the one determining the specific check to be executed, will be the option that has the same name as the `type`. Thus if we set the `type` to `vorgon`(this configuration type does not exist), then the vorgon configuration would expect its main data in the option `vorgon` as well. This ensures that we do not, when switching between different configuration types, by accident use configuration options of one type with another, potentially wreaking havoc.
+
 The following sections exist:
 - [[The [General] Section]] - The General Section contains default values as well as global values used by the System_Watchdog
 - The Configuration Types
