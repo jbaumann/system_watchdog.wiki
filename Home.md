@@ -8,6 +8,8 @@ On this page you can find detailed instructions that you can follow to install t
 
 Currently I‘m creating the Wiki. Pages above this line are already filled with information, the ones below are work in progress.
 
+[[Walkthrough: Installing the System_Watchdog in 10 easy steps]]
+
 The Configuration File:
 - [[The General Section]] - The General Section contains default values as well as global values used by the System_Watchdog
 - The Configuration Types
