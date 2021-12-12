@@ -6,16 +6,25 @@ On this page you can find detailed instructions that you can follow to install t
 
 [[Priming the System]] - When you are ready to turn on the functionality of the System_Watchdog read this short text
 
-Currently I‘m creating the Wiki. Pages above this line are already filled with information, the ones below are work in progress.
+## The Configuration File
 
-[[Walkthrough: Installing the System_Watchdog in 10 easy steps]]
+The configuration file contains everything needed to operate the System_Watchdog. It contains different sections defining configurations that test different parts of the system. One special section, the [general] section contains both global settings and fallback settings for the different configurations.
 
-The Configuration File:
+A configuration starts with its name in brackets e.g. [my cool config] followed by lines with options and their values, separated by an equal-sign. The available options are in part determined by the type of the configuration, which determines how the System_Watchdog will implement its functionality.
+
+The following sections exist:
 - [[The [General] Section]] - The General Section contains default values as well as global values used by the System_Watchdog
 - The Configuration Types
   - [[Command Type]] - The Command type executes an external command to determine whether the service is healthy
   - [[Network Type]] - The Network type checks whether at least on of the given networks is up
   - [[Connectivity]] - The Connectivity type checks whether a route exists to the given IP address
+
+Currently I‘m creating the Wiki. Pages above this line are already filled with information, the ones below are work in progress.
+
+[[Command-line Options]]
+
+[[Walkthrough: Installing the System_Watchdog in 10 easy steps]]
+
 # Possible Future Functionality
 Please note, that the functionality to use the following services is already available with the existing
 Configuration types, but these might be optimized regarding system overhead.
