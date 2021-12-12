@@ -12,7 +12,7 @@ The network type needs the following options to be set:
 | Option | Explanation |
 |---|---|
 | network | The network interfaces listed here (space-delimited) are checked and as long as at least one the interfaces is connected, the check is successful |
-| repair | This command is executed when the check was unsuccessful for longer than the set timeout. |
+| repair | This command is executed when the check was unsuccessful for longer than the set timeout |
 
 The network check is Linux-specific. We first check whether a device of the given name exists in `/sys/class/net/`, and in the next step read `/sys/class/net/<if_name>/flags`. If this file contains a 1, then for all intents and purposes it is active.
 
