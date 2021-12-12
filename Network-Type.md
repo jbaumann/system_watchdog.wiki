@@ -27,7 +27,7 @@ repair = sudo systemctl restart networking
 
 # Example
 ```
-[network]
+[my new network check]
 type = network
 network = eth0 wlan0
 repair = sudo systemctl restart networking
