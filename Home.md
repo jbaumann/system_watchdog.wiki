@@ -4,6 +4,8 @@ On this page you can find detailed instructions that you can follow to install t
 
 [[Installation on the Raspberry Pi]] - installing a daemon on Linux is no problem, but this text describes it anyways.
 
+[[Command-line Options]] - System_Watchdog offers a few command-line options that you can use when testing configurations.
+
 [[Priming the System]] - When you are ready to turn on the functionality of the System_Watchdog read this short text
 
 ## The Configuration File
@@ -20,8 +22,6 @@ The following sections exist:
   - [[Connectivity]] - The Connectivity type checks whether a route exists to the given IP address
 
 Currently I‘m creating the Wiki. Pages above this line are already filled with information, the ones below are work in progress.
-
-[[Command-line Options]]
 
 [[Walkthrough: Installing the System_Watchdog in 10 easy steps]]
 
