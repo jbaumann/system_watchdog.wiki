@@ -11,7 +11,7 @@ Currently I‘m creating the Wiki. Pages above this line are already filled with
 [[Walkthrough: Installing the System_Watchdog in 10 easy steps]]
 
 The Configuration File:
-- [[The General Section]] - The General Section contains default values as well as global values used by the System_Watchdog
+- [[The [General] Section]] - The General Section contains default values as well as global values used by the System_Watchdog
 - The Configuration Types
   - [[Command Type]] - The Command type executes an external command to determine whether the service is healthy
   - [[Network Type]] - The Network type checks whether at least on of the given networks is up
