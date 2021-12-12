@@ -1,4 +1,4 @@
-# Options
+# Mandatory Options
 The command type is used by setting the `type` accordingly:
 ```
 [my new command]
