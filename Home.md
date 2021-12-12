@@ -25,7 +25,7 @@ The following sections exist:
 
 Currently I‘m creating the Wiki. Pages above this line are already filled with information, the ones below are work in progress.
 
-[[Walkthrough: Installing the System_Watchdog in 10 easy steps]]
+[[Walkthrough: Installing the System_Watchdog in 8 easy steps]]
 
 # Possible Future Functionality
 Please note, that the functionality to use the following services is already available with the existing
