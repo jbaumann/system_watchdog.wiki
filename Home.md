@@ -26,6 +26,7 @@ The following sections exist:
   - [[Command Type]] - The Command type executes an external command to determine whether the service is healthy
   - [[Network Type]] - The Network type checks whether at least on of the given networks is up
   - [[Connectivity Type]] - The Connectivity type checks whether a route exists to the given IP address
+  - [[MQTT Type]] - The MQTT type listens to a list of topics for a message. If one is received until the timeout it is successful, otherwise the repair action will be executed
 
 # Possible Future Functionality
 Please note, that the functionality to use the following services is already available with the existing
