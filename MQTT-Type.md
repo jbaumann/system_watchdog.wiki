@@ -21,6 +21,7 @@ The mqtt type offers the following options:
 | password | if a password is needed for the connection to the MQTT service you can set it here. Important: If a password is needed then a user has to be set as well. A password in the credentials overwrites this setting (optional) |
 | credentials | A file name referencing a file that contains a user and optionally a password in two different lines (a semicolon ';' marks a comment until the end of the line). Entries in the credentials file overwrite the options 'user' and 'password' (optional) |
 | repair | This command is executed when the check was unsuccessful for longer than the set timeout |
+| timeout | The timeout defines the maximum allowed time between successful checks. If this is exceeded, then a repair action or a fallback action is executed |
 
 Typically with MQTT you will use both a sleep time and a timeout far longer than for other configurations, since most IOT devices send messages only at longer intervals.
 
@@ -62,4 +63,3 @@ The following options overwrite default values from the [general] section, if ne
 |---|---|
 | fallback action | This is the fallback action that is executed if repairing was unsuccessful |
 | sleep time | The daemon sleeps between checks of the current configuration for this time in seconds. |
-| timeout | The timeout defines the maximum allowed time between successful checks. If this is exceeded, then a repair action or a fallback action is executed |
