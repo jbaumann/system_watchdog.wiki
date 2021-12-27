@@ -2,6 +2,10 @@
 
 [[Walkthrough: Installing the System_Watchdog in 8 easy steps]]
 
+# Recipes
+
+[[Recipes for Configurations]] - On this page you can find recipes that you can use as a template to implement your own configurations.
+
 # Documentation
 
 On this page you can find detailed instructions that you can follow to install the System_Watchdog daemon.
