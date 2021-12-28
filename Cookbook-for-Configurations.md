@@ -20,10 +20,12 @@ This page contains recipes for the different configuration types that you can us
 ## Logging the Internet Connectivity
 ```
 [internet connectivity]
+data_file = /home/pi/connectivity.txt
+sh_cmd = /bin/date >> %(data_file)s
 type = command
 command = /bin/ping -c 1 -t 10 8.8.8.8
-repair = sh -c '/bin/date >> /home/pi/connectivity.txt'
-fallback action = sh -c '/bin/date >> /home/pi/connectivity.txt'
+repair = /bin/sh -c "%(sh_cmd)s"
+fallback action = /bin/sh -c "%(sh_cmd)s"
 sleep time = 20
 timeout = 30
 ```
