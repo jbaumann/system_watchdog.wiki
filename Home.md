@@ -2,10 +2,6 @@
 
 [[Walkthrough: Installing the System_Watchdog in 8 easy steps]]
 
-# Recipes
-
-[[Recipes for Configurations]] - On this page you can find recipes that you can use as a template to implement your own configurations.
-
 # Documentation
 
 On this page you can find detailed instructions that you can follow to install the System_Watchdog daemon.
@@ -31,6 +27,10 @@ The following sections exist:
   - [[Network Type]] - The Network type checks whether at least on of the given networks is up
   - [[Connectivity Type]] - The Connectivity type checks whether a route exists to the given IP address
   - [[MQTT Type]] - The MQTT type listens to a list of topics for a message. If one is received until the timeout it is successful, otherwise the repair action will be executed
+
+# Recipes
+
+[[Recipes for Configurations]] - On this page you can find recipes that you can use as a template to implement your own configurations.
 
 # Possible Future Functionality
 Please note, that the functionality to use the following services is already available with the existing
