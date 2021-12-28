@@ -12,7 +12,7 @@ On this page you can find detailed instructions that you can follow to install t
 
 [[Priming the System]] - When you are ready to turn on the functionality of the System_Watchdog read this short text
 
-## The Configuration File
+# The Configuration File
 
 The configuration file contains everything needed to operate the System_Watchdog. It contains different sections defining configurations that test different parts of the system. One special section, the [general] section contains both global settings and fallback settings for the different configurations.
 
@@ -28,9 +28,9 @@ The following sections exist:
   - [[Connectivity Type]] - The Connectivity type checks whether a route exists to the given IP address
   - [[MQTT Type]] - The MQTT type listens to a list of topics for a message. If one is received until the timeout it is successful, otherwise the repair action will be executed
 
-# Recipes
+# Cookbook
 
-[[Recipes for Configurations]] - On this page you can find recipes that you can use as a template to implement your own configurations.
+[[Cookbook for Configurations]] - On this page you can find recipes that you can use as a template to implement your own configurations.
 
 # Possible Future Functionality
 Please note, that the functionality to use the following services is already available with the existing
