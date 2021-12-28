@@ -1,3 +1,18 @@
+# Introduction
+
+We are using a Python-specific configuration file format (based on the configparser module) that contains different sections that are named inside square brackets [ and ], and contain keys and values separated by an equal-sign. Lines that begin with a semicolon are comments and can help to document the configurations.
+
+In addition you can use some variable substitution using a special syntax (the basic interpolation functionality of the configparser). This syntax looks as follows:
+```
+[my config]
+home_dir = /home/pi
+data_file = %(home_dir)s/data.txt
+```
+Starting with the two characters `%(, followed by the key itself and then the two characters `)s` you instruct the parser to substitute this string with the contents of the key (or variable). In our example, this leads to the value for `data_file` being `/home/pi/data.txt`.
+
+The one minor drawback is that using the percentage-sign verbatim now needs an escape i.e., if you want to have a `%`you now have to use two percentage-signs `%%`. But this is a minor price to pay for the additional functionality.
+
+
 # Recipes for Configurations
 
 This page contains recipes for the different configuration types that you can use as a template to write your own configurations. These recipes have been tested, but always check and verify that they work in your environment as well.
