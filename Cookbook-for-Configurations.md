@@ -33,3 +33,29 @@ To check the internet connectivity we use a ping to the Google DNS server 8.8.8.
 
 This means that as long as the ping is not successful, every minute will be logged with an entry in the file connectivity.txt.
 
+## Logging both Internet and Network Connectivity
+
+This recipe builds heavily on the previous example and simply adds a second configuration that checks whether we are connected to a network at all.
+
+```
+[internet connectivity]
+data_file = /home/pi/connectivity.txt
+sh_cmd = /bin/date +'Internet: %%F %%R' >> %(data_file)s
+type = command
+command = /bin/ping -c 1 -t 10 8.8.8.8
+repair = /bin/sh -c "%(sh_cmd)s"
+fallback action = /bin/sh -c "%(sh_cmd)s"
+sleep time = 20
+timeout = 30
+
+[local connectivity]
+data_file = /home/pi/connectivity.txt
+sh_cmd = /bin/date +'Local: %%F %%R' >> %(data_file)s
+type = connectivity
+connectivity = 1.2.3.4
+repair = /bin/sh -c "%(sh_cmd)s"
+fallback action = /bin/sh -c "%(sh_cmd)s"
+sleep time = 20
+timeout = 30
+```
+We use a very similar configuration for the internet connectivity. But we add our own format to the output of the date program, and that uses the percentage-sign, which we have to escape by typing it twice. This allows us to log information from both configurations into one file.
