@@ -59,3 +59,5 @@ sleep time = 20
 timeout = 30
 ```
 We use a very similar configuration for the internet connectivity. But we add our own format to the output of the date program, and that uses the percentage-sign, which we have to escape by typing it twice. This allows us to log information from both configurations into one file.
+
+For checking the local connectivity we use the built-in connectivity configuration type. Repair and fallback action are the same as in the internect connectivity typy.
