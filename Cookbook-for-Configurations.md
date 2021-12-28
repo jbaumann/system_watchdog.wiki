@@ -8,7 +8,7 @@ In addition you can use some variable substitution using a special syntax (the b
 home_dir = /home/pi
 data_file = %(home_dir)s/data.txt
 ```
-Starting with the two characters `%(, followed by the key itself and then the two characters `)s` you instruct the parser to substitute this string with the contents of the key (or variable). In our example, this leads to the value for `data_file` being `/home/pi/data.txt`.
+Starting with the two characters `%(`, followed by the key itself and then the two characters `)s` you instruct the parser to substitute this string with the contents of the key (or variable). In our example, this leads to the value for `data_file` being `/home/pi/data.txt`.
 
 The one minor drawback is that using the percentage-sign verbatim now needs an escape i.e., if you want to have a `%`you now have to use two percentage-signs `%%`. But this is a minor price to pay for the additional functionality.
 
