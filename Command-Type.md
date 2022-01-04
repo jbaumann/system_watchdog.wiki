@@ -14,11 +14,13 @@ The command type needs the following options to be set:
 | command | This command is executed to check whether the watched service is working as intended |
 | repair | This command is executed when the check was unsuccessful for longer than the set timeout |
 
-All commands have to use the full path to the executable to ensure that it can be found. Otherwise some errors might occur that are very hard to find. The command has to return the value 0 to signal a successful execution, and the value 1 to signal that something went wrong. Most Linux commands do this already. Command-line parameters can be used without limitation.
-
 It is a good idea to use commands that execute as fast as possible to ensure a timely reaction. Adapt your sleep time and your timeout according to the maximum time the command might need.
 
 ## Testing a Command
+One very important design decision for this configuration type is that an error (one that leads to an exception in Python) in one of the commands for checking, repairing for the fallback action leads to a direct termination of the configuration. This means that you should test your commands thoroughly before using them in a production environment.
+
+All commands have to use the full path to the executable to ensure that it can be found. Otherwise some errors might occur that are very hard to find. The command has to return the value 0 to signal a successful execution, and the value 1 to signal that something went wrong. Most Linux commands do this already. Command-line parameters can be used without limitation.
+
 Testing whether a command conforms to this is pretty simple. You execute the command on the command-line and after its execution, check its return value with the command 
 ```
 > echo $?
