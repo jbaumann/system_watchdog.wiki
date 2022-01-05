@@ -36,7 +36,7 @@ The following sections exist:
 Actually, nearly all of the configuration types are implemented as plugins (the shortest of which has around 45 lines of code including comments). Templates allow you to very simply implement your own configuration types and thus add to the functionality of the System_Watchdog with minmimal effort.
 
 The following text explains how to do this:
-[Implementing Your Own Plugin](../../wiki/Walkthrough:-Implementing-Your-Own-Plugin)
+[[Walkthrough: Implementing Your Own Plugin]]
 
 # Possible Future Functionality
 Please note, that the functionality to use the following services is already available with the existing
