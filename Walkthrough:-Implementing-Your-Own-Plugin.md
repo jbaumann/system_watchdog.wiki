@@ -65,7 +65,7 @@ If the timeout is reached for the first time, then the repair action is executed
 If the timeout is reached for the second time, then the fallback action is executed. Again, if you have registered a function for this, then the function is called. Otherwise, the contents of the `fallback` option is used as a shell command and executed. The timeout is reset to 0 and the timeout count is reset to 0 as well (meaning that at the next timeout the repair command is tried again).
 
 # Templates
-In the `plugins/` subdirectory you find two template files, `template.py` and `template_min.py`. Both are fully functional without doing anything. They allow you to experiment with the flow of the execution and how the architecture works.
+In the `plugins/` subdirectory you find two template files, [template.py](https://github.com/jbaumann/system_watchdog/blob/develop/plugins/template.py) and [template_min.py](https://github.com/jbaumann/system_watchdog/blob/develop/plugins/template_min.py). Both are fully functional without doing anything. They allow you to experiment with the flow of the execution and how the architecture works.
 
 The file `template.py` contains the full implementations of functions for the maximum flexibility, the file `template_min.py` contains a minimal implementation that provides only the `check` functionality. Actually most of the existing plugins are based on this second and simpler template.
 
