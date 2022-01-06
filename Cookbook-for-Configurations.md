@@ -25,7 +25,7 @@ sh_cmd = /bin/date >> %(data_file)s
 type = command
 command = /bin/ping -c 1 -t 10 8.8.8.8
 repair = /bin/sh -c "%(sh_cmd)s"
-fallback action = /bin/sh -c "%(sh_cmd)s"
+fallback = /bin/sh -c "%(sh_cmd)s"
 sleep time = 20
 timeout = 30
 ```
@@ -44,7 +44,7 @@ sh_cmd = /bin/date +'Internet: %%F %%R' >> %(data_file)s
 type = command
 command = /bin/ping -c 1 -t 10 8.8.8.8
 repair = /bin/sh -c "%(sh_cmd)s"
-fallback action = /bin/sh -c "%(sh_cmd)s"
+fallback = /bin/sh -c "%(sh_cmd)s"
 sleep time = 20
 timeout = 30
 
@@ -54,7 +54,7 @@ sh_cmd = /bin/date +'Local: %%F %%R' >> %(data_file)s
 type = connectivity
 connectivity = 1.2.3.4
 repair = /bin/sh -c "%(sh_cmd)s"
-fallback action = /bin/sh -c "%(sh_cmd)s"
+fallback = /bin/sh -c "%(sh_cmd)s"
 sleep time = 20
 timeout = 30
 ```
