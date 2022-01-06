@@ -15,6 +15,6 @@ The following options are default values that can be overwritten in every config
 
 | Option | Explanation |
 |---|---|
-| fallback action | This is the fallback action that is executed if repairing was unsuccessful |
+| fallback | This is the fallback action that is executed if repairing was unsuccessful |
 | sleep time | The daemon sleeps between checks for this time in seconds. While the main thread only sleeps according to the global sleep time, the different configuration can set their own value |
 | timeout | The timeout defines the maximum allowed time between successful checks. If this is exceeded, then a repair action or a fallback action is executed |
