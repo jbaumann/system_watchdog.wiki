@@ -40,7 +40,7 @@ server = my_mqtt_server
 ; port = 1883
 topic = first_floor/living_room/sensor/tele/STATE, first_floor/living_room/sensor/tele/LWT
 repair = sudo systemctl restart networking
-fallback action = ls -l
+fallback = ls -l
 ;credentials = credentials.txt
 ;user = user
 ;password = passwd
@@ -61,5 +61,5 @@ The following options overwrite default values from the [general] section, if ne
 
 | Option | Explanation |
 |---|---|
-| fallback action | This is the fallback action that is executed if repairing was unsuccessful |
+| fallback | This is the fallback action that is executed if repairing was unsuccessful |
 | sleep time | The daemon sleeps between checks of the current configuration for this time in seconds. |
