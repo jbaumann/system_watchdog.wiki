@@ -38,6 +38,6 @@ The following options overwrite default values from the [general] section, if ne
 
 | Option | Explanation |
 |---|---|
-| fallback action | This is the fallback action that is executed if repairing was unsuccessful |
+| fallback | This is the fallback action that is executed if repairing was unsuccessful |
 | sleep time | The daemon sleeps between checks of the current configuration for this time in seconds. |
 | timeout | The timeout defines the maximum allowed time between successful checks. If this is exceeded, then a repair action or a fallback action is executed |
